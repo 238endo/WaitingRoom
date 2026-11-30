@@ -19,6 +19,7 @@ switch (builder.Configuration["QueueStore:Provider"])
             ?? throw new InvalidOperationException("接続先 WaitingRoom が設定されていません。");
 
         builder.Services.AddSingleton<IQueueStore>(new SqlQueueStore(connectionString));
+        builder.Services.AddSingleton(new SqlDailyReceptionCountStore(connectionString));
         break;
 
     default:
@@ -27,6 +28,7 @@ switch (builder.Configuration["QueueStore:Provider"])
 }
 
 builder.Services.AddScoped<QueueService>();
+builder.Services.AddScoped<DailyReportsService>();
 
 var app = builder.Build();
 

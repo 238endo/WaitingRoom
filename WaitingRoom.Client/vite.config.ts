@@ -16,9 +16,10 @@ export default defineConfig({
                 // 左側が出力名のもと、右側が最初に読み込む .tsx のパス。
                 'waiting-room': 'src/WaitingRoom.tsx',
                 'reception': 'src/Reception.tsx',
+                'reception-history': 'src/ReceptionHistory.tsx',
             },
             output: {
-                // [name] に input の左側の名前が入り、waiting-room.js と reception.js になる。
+                // [name] に input の左側の名前が入る。たとえば reception-history.js を生成する。
                 // 各 .cshtml は /js/react/ の下にある、自分の画面用のファイルを読み込む。
                 entryFileNames: '[name].js',
             },

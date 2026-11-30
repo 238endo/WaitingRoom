@@ -4,7 +4,7 @@ namespace WaitingRoom.Web.Controllers;
 
 /// <summary>
 /// 画面を開くリクエストを受け取り、ブラウザーにHTMLを返すコントローラーです。
-/// 受付画面や待合室画面の表示を担当します。
+/// 受付画面、待合室画面、受付件数の履歴ページの表示を担当します。
 /// </summary>
 public class PagesController : Controller
 {
@@ -32,6 +32,14 @@ public class PagesController : Controller
     /// 待合室の利用者に受付状況を表示するビューを返します。
     /// </summary>
     public IActionResult WaitingRoom()
+    {
+        return View();
+    }
+
+    /// <summary>
+    /// 受付係が日次集計を確認する履歴ページのビューを返します。
+    /// </summary>
+    public IActionResult ReceptionHistory()
     {
         return View();
     }

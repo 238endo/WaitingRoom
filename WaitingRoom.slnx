@@ -6,6 +6,7 @@
     <File Path="docs/images/受付画面と待合室画面 .png" />
     <File Path="docs/images/呼び出すAPI図解.png" />
     <File Path="docs/images/待合室画面.png" />
+    <File Path="docs/notes/AzureSQLDatabaseメモ.md" />
     <File Path="docs/tests/単体テスト.md" />
     <File Path="docs/tests/結合テスト.md" />
     <File Path="docs/テーブル定義書.md" />
@@ -14,6 +15,7 @@
     <File Path="README.md" />
     <File Path="WaitingRoom.Web.http" />
   </Folder>
+  <Project Path="WaitingRoom.Functions/WaitingRoom.Functions.csproj" Id="fdd54f32-51f3-48ed-b2af-bbbd65093ce0" />
   <Project Path="WaitingRoom.Web.Tests/WaitingRoom.Web.Tests.csproj" Id="bc498bde-29c3-48c5-a7b5-e225f63b989c" />
   <Project Path="WaitingRoom.Web/WaitingRoom.Web.csproj" />
 </Solution>
