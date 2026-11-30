@@ -7,6 +7,9 @@ public sealed class QueueService
 {
     private readonly IQueueStore _queueStore;
 
+    /// <summary>
+    /// コンストラクターインジェクションで、受付処理に使うストアを受け取ります。
+    /// </summary>
     public QueueService(IQueueStore queueStore)
     {
         _queueStore = queueStore;
